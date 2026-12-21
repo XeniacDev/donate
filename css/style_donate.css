@@ -185,7 +185,7 @@ body {
     position: relative;
 }
 
-.btc-box {
+.gram-box {
     grid-column: 2;
     grid-row: 1;
     width: 400px;
@@ -199,7 +199,7 @@ body {
     position: relative;
 }
 
-.ton-box {
+.btc-box {
     grid-column: 1;
     grid-row: 2;
     width: 400px;
@@ -214,7 +214,7 @@ body {
     position: relative;
 }
 
-.polygon-box {
+.bnb-box {
     grid-column: 2;
     grid-row: 2;
     width: 400px;
@@ -274,7 +274,7 @@ body {
     position: relative;
 }
 
-.dot-box {
+.polygon-box {
     grid-column: 2;
     grid-row: 4;
     width: 400px;
@@ -289,7 +289,7 @@ body {
     position: relative;
 }
 
-.ada-box {
+.dot-box {
     grid-column: 1;
     grid-row: 5;
     width: 400px;
@@ -304,7 +304,7 @@ body {
     position: relative;
 }
 
-.link-box {
+.ada-box {
     grid-column: 2;
     grid-row: 5;
     width: 400px;
@@ -700,7 +700,7 @@ body {
         position: relative;
     }
 
-    .btc-box {
+    .gram-box {
         grid-column: 1;
         grid-row: 2;
         width: 320px;
@@ -715,7 +715,7 @@ body {
         position: relative;
     }
 
-    .ton-box {
+    .btc-box {
         grid-column: 1;
         grid-row: 3;
         width: 320px;
@@ -730,7 +730,7 @@ body {
         position: relative;
     }
 
-    .polygon-box {
+    .bnb-box {
         grid-column: 1;
         grid-row: 4;
         width: 320px;
@@ -790,7 +790,7 @@ body {
         position: relative;
     }
 
-    .dot-box {
+    .polygon-box {
         grid-column: 1;
         grid-row: 8;
         width: 320px;
@@ -805,7 +805,7 @@ body {
         position: relative;
     }
 
-    .ada-box {
+    .dot-box {
         grid-column: 1;
         grid-row: 9;
         width: 320px;
@@ -820,7 +820,7 @@ body {
         position: relative;
     }
 
-    .link-box {
+    .ada-box {
         grid-column: 1;
         grid-row: 10;
         width: 320px;
