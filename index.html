@@ -335,14 +335,14 @@
 
 <script>
     function copyAddressToClipboard(cryptoAddressTextId, cryptoTitleId) {
-        address = document.getElementById(cryptoAddressTextId).textContent;
-        title = document.getElementById(cryptoTitleId).textContent;
+        let address = document.getElementById(cryptoAddressTextId).textContent;
+        let title = document.getElementById(cryptoTitleId).textContent;
 
         // Copy address to clipboard
         navigator.clipboard.writeText(address);
 
         // Show snackbar div
-        var snackbarDiv = document.getElementById("snackbar");
+        let snackbarDiv = document.getElementById("snackbar");
 
         // Set snackbar text
         snackbarDiv.textContent = title + " address successfully copied to clipboard.";
